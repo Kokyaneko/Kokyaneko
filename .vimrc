@@ -11,8 +11,12 @@ set autoindent      " 改行時に前の行のインデントを継続する
 set wildmenu
 set showcmd
 
-" タグファイルの指定
+set noswapfile      " No swap file
+
+" タグファイル
 set tags=tags;
+set dictionary+=tags
+inoremap <C-Space> <C-x><C-]>
 
 
 " セッションの保存と自動復元
