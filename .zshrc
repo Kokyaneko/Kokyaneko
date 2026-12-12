@@ -26,10 +26,10 @@ zstyle ':chpwd:*' recent-dirs-max 20
 zstyle ':chpwd:*' recent-dirs-default true
 
 # .zsh_historyの基本設定 (履歴の共有や保存のポリシー)
-export HISTSIZE=10000
-export SAVEHIST=10000
-setopt inc_append_history
-setopt share_history
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+setopt share_history        # 共有 + 即時追記を含む
 setopt hist_ignore_dups
 setopt hist_ignore_space
 
