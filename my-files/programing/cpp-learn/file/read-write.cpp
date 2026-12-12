@@ -11,22 +11,23 @@ int main(){
     getline(cin,fn);
     // reading
     ifstream in(fn);
-    if(!in){
-        cout<<"load error!"<<endl;
-        return 0;
-    }
-
     vector<string> sum;
-
-    string line;
-    while(getline(in,line)){
-        sum.push_back(line);
+    sum.push_back("");
+    if(!in){
+        cout<<"load error! (read)"<<endl;
+    } else {
+        string line;
+        while(getline(in,line)){
+            sum.push_back(line);
+        }
     }
+
+    in.close();
 
     // writing
     ofstream out(fn);
     if(!out){
-        cout<<"load error!"<<endl;
+        cout<<"load error! (write)"<<endl;
         return 0;
     }
 
