@@ -14,12 +14,12 @@ int main(){
         string s,t;
         cin>>s>>t;
         for(int i=0;i<n;i++){
-            if(s[i]=='1' and t[i]=='0') ok[i]++;
+            if(s[i]=='1' and t[i]=='1') ok[i]++;
         }
     }
-    int ans=0;
+    int ans=n;
     for(int i=0;i<n;i++){
-        if(ok[i]!=0) ans++;
+        if(ok[i]!=0) ans--;
     }
     cout<<ans<<endl;
     return 0;
