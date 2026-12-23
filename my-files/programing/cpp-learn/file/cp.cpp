@@ -14,7 +14,7 @@ int main(){
     cout<<"copy as:";
     getline(cin,after_fn);
 
-    fs::copy_file(before_fn, after_fn, fs::copy_options::overwrite_existing);
+    fs::copy(before_fn, after_fn, fs::copy_options::overwrite_existing);
     // デフォルトでは,書き込み先にファイルがあると,エラーを出力する.
     // オプションを付けることで,上書きが可能になる.
 

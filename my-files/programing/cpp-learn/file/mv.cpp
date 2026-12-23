@@ -15,7 +15,7 @@ int main(){
     getline(cin,after_fn);
 
     fs::rename(before_fn,after_fn); // 異なるマウントポイントで動かす等のことはエラーが出る.
-    // その場合は,cp+rmを使うといい.
+                                    // その場合は,cp+rmを使うといい.
 
     return 0;
 }
